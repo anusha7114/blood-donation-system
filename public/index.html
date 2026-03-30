@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blood Donation System</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to right, #ff6b6b, #ffe6e6);
+        }
+
+        .header {
+            text-align: center;
+            padding: 50px 20px;
+            background: #e74c3c;
+            color: white;
+        }
+
+        .header h1 { 
+            font-size: 50px; 
+            margin: 0; 
+        }
+
+        .header p { 
+            font-size: 20px; 
+            margin-top: 10px; 
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 80px;
+        }
+
+        .card {
+            background-color: white;
+            width: 320px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+            padding: 30px 20px;
+        }
+
+        .card:hover { 
+            transform: translateY(-10px); 
+            box-shadow: 0 15px 35px rgba(0,0,0,0.3); 
+        }
+
+        .card h3 { 
+            color: #e74c3c; 
+            margin: 20px 0 10px 0; 
+        }
+
+        .card p { 
+            color: #555; 
+            margin: 0 20px 20px 20px; 
+        }
+
+        .card button {
+            background-color: #e74c3c;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            margin-top: 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background 0.3s;
+        }
+
+        .card button:hover { 
+            background-color: #c0392b; 
+        }
+
+        @media(max-width:650px){ 
+            .container { 
+                flex-direction: column; 
+            } 
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="header">
+    <h1>Blood Donation System</h1>
+    <p>Donate Blood, Save Lives</p>
+</div>
+
+<div class="container">
+    
+    <!-- Donor Card ONLY -->
+    <div class="card">
+        <h3>Donor</h3>
+        <p>Register as a blood donor to help save lives.</p>
+        <button onclick="location.href='register.html'">Register</button>
+    </div>
+
+</div>
+
+</body>
+</html>
